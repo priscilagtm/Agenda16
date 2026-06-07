@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papelaria Fofa</title>
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        h1, h2, h3, h4, h5, h6 {
+            font-family: "dynapuff", cursive;
+            text-align: center;
+        }
+        h1 {
+            color: #0097b2;
+        }
+        h2 {
+            color: #ff69b4;
+        
+        }
+        h3 {
+            color: #24501d;
+        }
+        body {
+            font-family: "helvetica world", "open sans", sans-serif; 
+            background-color: #F9F6EE;         
+        }  
+        .w3-sidebar {
+            background-color: #fffacd;
+            width: 120px;
+        }
+        /* Ajustado para 120px para alinhar perfeitamente com a largura da sidebar */
+        #main, #inicio, #parceiros, #faq {
+            margin-left: 120px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="w3-sidebar w3-bar-block w3-center">
+        <a href="#inicio" class="w3-bar-item w3-button w3-padding-large w3-hover-text-cyan w3-text-purple">
+            <i class="fa fa-home w3-xxlarge"></i>
+            <p>Início</p>
+        </a>
+  
+        <a href="#produtos" class="w3-bar-item w3-button w3-padding-large w3-hover-text-cyan w3-text-purple">
+            <i class="fa fa-product-hunt w3-xxlarge"></i>
+            <p>Produtos</p>
+        </a>        
+        
+        <a href="#parceiros" class="w3-bar-item w3-button w3-padding-large w3-hover-text-cyan w3-text-purple">
+            <i class="fa fa-users w3-xxlarge"></i>
+            <p>Parceiros</p>
+        </a>
+        <a href="#faq" class="w3-bar-item w3-button w3-padding-large w3-hover-text-cyan w3-text-purple">
+            <i class="fa fa-question-circle w3-xxlarge"></i>
+            <p>FAQ</p>
+        </a>
+    </nav>
+
+    <div class="w3-padding-large" id="main">
+        <img src="logo.jpeg" alt="logo" class="w3-image w3-animate-top" style="display:block; margin:auto; height:auto; width: 450px;">
+        <h1 class="w3-animate-top"><b>Bem-vindo à Papelaria Fofa!</b></h1>
+    </div>
+    
+    <div id="inicio" class="w3-padding-large">
+        <h3 class="w3-animate-right"><i>Pequenos detalhes que encantam o seu dia</i></h3><br>
+        <h5 class="w3-padding-large">Essa loja é feita para você que gosta de coisas coloridas, às vezes úteis, às vezes inúteis, porém sempre fofas! Nossa missão é trazer produtos de qualidade para tornar sua rotina de estudos e administrativas mais divertidas e fofas!!!</h5>
+    </div>
+
+<div id="produtos" class="w3-padding-large">
+        <h2 class="w3-center w3-padding-16 w3-animate-top">Produtos lindos e fofos!!</h2>
+        <div class="w3-content w3-section w3-center" style="max-width:500px">
+            <img class="slide" src="lapisdecor.jpg" alt="Lápis Decorativo" style="height:250px" width="auto">
+            <img class="slide" src="canetasbic.jpg" alt="Canetas BIC" style="height:250px" width="auto">
+            <img class="slide" src="caderno1.jpg" alt="Cadernos" style="height:250px" width="auto">
+        </div>
+</div>div>
+
+<script>
+    var index=0;
+    carousel();
+    function carousel(){
+        var i;
+        var x=document.getElementsByClassName("slide");
+        for(i=0; i<x.length; i++){
+            x[i].style.display="none";
+        }
+        index++;
+        if(index > x.length){index=1}
+        x[index-1].style.display="block";
+        x[index-1].style.margin = "0 auto";
+        setTimeout(carousel, 2000);
+    }
+</script>
+
+<h2 class="w3-center w3-padding-16 w3-animate-top">Nossos parceiros</h2>
+<h3>Custam absurdamente caros, mas deixarão você feliz!!</h3>
+        <div class="w3-row w3-padding-16 w3-section w3-center">
+            <div class="w3-third w3-section">
+                <span class="w3-xlarge">Desenho</span><br>
+                <img src="faber.jpeg" alt="Faber Castell" width="250" style="display:block; margin:auto; padding: 24px; height:auto;">
+            </div>
+            <div class="w3-third w3-section">
+                <span class="w3-xlarge">Escrita</span><br>
+                <img src="tilibra.jpeg" alt="Tilibra" width="250" style="display:block; margin:auto; padding: 24px; height:auto;">
+            </div>
+            <div class="w3-third w3-section">
+                <span class="w3-xlarge">Escrita</span><br>
+                <img src="bic.jpeg" alt="Bic" width="250" style="display:block; margin:auto; padding: 24px; height:auto;">
+            </div>
+        </div>
+    </div>
+    
+    <div id="faq" class="w3-padding-large">
+        <h2>FAQ - confira as perguntas mais frequentes</h2>
+        <div class="w3-animate-zoom" style="font-size: 18px;">
+            <ul>
+                <li><b>Quais são os métodos de pagamento disponíveis?</b><br>
+                    R: Aceitamos cartões de crédito, débito, Pix e boleto bancário.</li>
+                <li><b>Qual é o prazo de entrega?</b><br>
+                    R: O prazo de entrega varia de acordo com a região, mas geralmente é de 3 a 7 dias úteis.</li>
+                <li><b>Posso devolver um produto?</b><br>
+                    R: Sim, aceitamos devoluções dentro do prazo de 30 dias após a compra, desde que o produto esteja em condições originais.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="w3-bottombar w3-center w3-padding-16">
+        <p><i>Rua das Casas, n° 123, Cidade de Deus, São Paulo, SP</i></p>
+        <p><i>© 2024 Papelaria Fofa. Todos os direitos reservados</i></p>
+    </div>
+
+</body> 
+</html>
